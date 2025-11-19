@@ -52,10 +52,20 @@ liked_songs = {
 
 }
 
+def song_in_liked_songs(song):
+    if song in liked_songs.keys():
+        print("The song is in the playlist!")
+        answer = input("Do you want to remove it? ")
+        if answer.lower() == "yes":
+            liked_songs.pop(song)
+            print("The song: " , song , " had been removed successfully!")
+
 
 
 
 def main():
-    pass
+    song = input("What song is it? ")
+    song_in_liked_songs(song)
+main()
 
 
